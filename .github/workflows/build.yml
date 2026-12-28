@@ -16,6 +16,7 @@ jobs:
       matrix:
         release:
           - 25.12.6
+          - 25.12.7
         arch:
           - mediatek-filogic
 
